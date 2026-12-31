@@ -1,0 +1,6 @@
+Outputs/
+.Rhistory
+.RData
+.Rproj.user/
+*.tif
+*.tif.*
